@@ -20,3 +20,15 @@ PWA estático, instalável em Android e iPhone, com seis módulos de roteiros e 
 - Este projeto não usa logotipo oficial da Afya nem afirma afiliação institucional.
 
 Idealização e desenvolvimento pedagógico: Profa. Dra. Larissa Mirelle de Oliveira Pereira.
+
+
+## Tutor com IA — versão 1.1
+
+1. Acesse https://aistudio.google.com/apikey e crie sua chave individual, se o plano gratuito estiver disponível para sua conta/região.
+2. Abra o MEDI > Configurar acesso gratuito à IA > cole a chave > Ativar IA nesta sessão.
+3. Envie uma pergunta no módulo Estudar ou nos demais módulos.
+4. A chave fica apenas na memória da aba e é descartada ao fechar/recarregar. A chave é enviada diretamente à API Google Gemini via HTTPS; mensagens também são enviadas ao Google.
+5. **Nunca** publique uma chave no GitHub, inclua-a no código ou distribua uma única chave aos estudantes. Para implantação institucional, configure um backend seguro com limites de uso, autenticação e política de privacidade.
+6. Se o serviço recusar o modelo, altere o seletor. A modalidade gratuita e os modelos disponíveis podem mudar.
+
+O modo offline mantém roteiros e registros, mas a conversa com IA exige internet.
