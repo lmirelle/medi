@@ -32,3 +32,7 @@ Idealização e desenvolvimento pedagógico: Profa. Dra. Larissa Mirelle de Oliv
 6. Se o serviço recusar o modelo, altere o seletor. A modalidade gratuita e os modelos disponíveis podem mudar.
 
 O modo offline mantém roteiros e registros, mas a conversa com IA exige internet.
+
+
+## Atualização 1.2 (19/11/2026)
+Modelos padrão atualizados conforme erros retornados pela API Gemini em novembro de 2026. Se o modelo selecionado estiver indisponível, o app consulta `models.list` para tentar um modelo com `generateContent` disponível à chave. O service worker usa rede primeiro e cache como alternativa offline. A disponibilidade e a cota gratuita dependem da conta Google e não foram testadas com uma chave real neste pacote.
