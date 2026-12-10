@@ -1,0 +1,1 @@
+import {build} from 'esbuild';await build({entryPoints:['src/main.tsx'],bundle:true,minify:true,jsx:'automatic',outfile:'app.js',target:['es2020'],define:{'process.env.NODE_ENV':'"production"'},legalComments:'eof'});console.log('Oficina compilada.');

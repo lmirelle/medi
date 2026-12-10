@@ -1,0 +1,1 @@
+import React from 'react';import{createRoot}from'react-dom/client';import Oficina from './Oficina';createRoot(document.getElementById('root')!).render(<Oficina/>);

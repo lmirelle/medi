@@ -1,0 +1,8 @@
+name = "oficina-soi-mcm-api"
+main = "worker.ts"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "oficina-soi-mcm"
+database_id = "PREENCHER_COM_ID_DO_SEU_BANCO"
